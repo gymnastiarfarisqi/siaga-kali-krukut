@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siaga Kali Krukut</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE  occasion: a citizen flood campaign, urgent but calm and factual
+   IDEA   a river staff gauge (papan duga air): stripes, water marks, siaga levels
+   PICTURE cross-section of Kali Krukut: the old 20 m channel ghosted, today's 3 m channel, houses on the old bed, water over the banks, a gauge beside it
+   COLOUR deep river #0b2a3d, water blue #2f8fb3, siaga orange #f26b1d, white
+   TYPE   Archivo 800 display + Source Sans 3 text
+   LAYOUT laptop: title top-left over full-width cross-section; phone: title, picture, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08141c);--ink:light-dark(#0e1b24,#e8eef2);--soft:light-dark(#4a5a66,#9fb2bf);--panel:light-dark(#eef4f7,#0f2230);--line:light-dark(#cfdbe2,#1f3a4c);--river:#0b2a3d;--water:#2f8fb3;--siaga:#f26b1d;--siagaInk:light-dark(#b84a0c,#ff9a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+h3{font-size:21px;line-height:1.2;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:19px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--river);color:#fff;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.brand{font-family:Archivo,sans-serif;font-weight:800;font-size:19px;display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand i{display:block;width:12px;height:26px;background:repeating-linear-gradient(#fff 0 4px,var(--siaga) 4px 8px);border-radius:2px}
+.nav nav{display:flex;flex-wrap:wrap;gap:2px 16px}
+.nav nav a{color:#cfe6f1;text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+.nav nav a:hover,.nav nav a:focus-visible{color:#fff;text-decoration:underline}
+</style>
+<header class="nav">
+  <a class="brand" href="#atas"><i></i>Siaga Kali Krukut</a>
+  <nav aria-label="Navigasi utama">
+    <a href="#masalah">Masalah</a><a href="#data">Data</a><a href="#kebijakan">Kebijakan</a><a href="#solusi">Solusi</a><a href="#esai">Esai</a><a href="#umpan-balik">Umpan balik</a><a href="#penulis">Penulis</a>
+  </nav>
+</header>
+
+<style>
+.hero{background:var(--river);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;gap:18px}
+.hero h1{font-size:clamp(36px,6vw,64px);max-width:16ch}
+.hero .lead{color:#bcd7e4;max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn.main{background:var(--siaga);color:#fff}
+.btn.ghost{border-color:#7fb6cf;color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.scene{position:relative;margin-top:10px;aspect-ratio:600/330;max-height:470px;width:100%}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.flood{animation:naik 6s ease-in-out infinite alternate}
+@keyframes naik{from{transform:translateY(8px)}to{transform:translateY(-4px)}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:#cfe6f1;padding:12px 0 22px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend b{display:inline-block;width:26px;height:12px;border-radius:2px}
+</style>
+<section class="band hero" id="atas">
+  <div class="wrap">
+    <h1>Kali Krukut menyempit, Kemang terus kebanjiran</h1>
+    <p class="lead">Di sebagian titik, lebar Kali Krukut tinggal sekitar 3 meter dari semula 20 meter. Setiap hujan deras, airnya naik ke jalan dan rumah warga Jakarta Selatan. Aturannya sudah ada, tetapi pelaksanaannya belum sampai ke lapangan. Kampanye ini mengajak warga ikut menjaga kali dari rumah sendiri.</p>
+    <div class="cta"><a class="btn main" href="#solusi">Lihat yang bisa kamu lakukan</a><a class="btn ghost" href="#data">Lihat datanya</a></div>
+    <div class="scene" role="img" aria-label="Penampang Kali Krukut: alur asli selebar sekitar 20 meter kini terisi rumah, tersisa alur sekitar 3 meter, dan air meluap ke permukiman">
+      <svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb0d4"/><stop offset="1" stop-color="#1d6d8e"/></linearGradient>
+          <linearGradient id="tanah" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a3f"/><stop offset="1" stop-color="#1c2620"/></linearGradient>
+          <g id="rumah"><rect x="0" y="-34" width="46" height="34" fill="#e9e2d6"/><rect x="0" y="-34" width="12" height="34" fill="#cfc6b6"/><polygon points="-4,-34 23,-56 50,-34" fill="#c4553a"/><polygon points="23,-56 50,-34 36,-34" fill="#9e3f2a"/><rect x="18" y="-20" width="10" height="20" fill="#7a5a44"/><rect x="32" y="-28" width="9" height="8" fill="#9cc9dd"/></g>
+          <g id="gedung"><rect x="0" y="-90" width="54" height="90" fill="#d8dde2"/><rect x="0" y="-90" width="14" height="90" fill="#b9c1c8"/><g fill="#86a9bd"><rect x="20" y="-80" width="8" height="10"/><rect x="34" y="-80" width="8" height="10"/><rect x="20" y="-60" width="8" height="10"/><rect x="34" y="-60" width="8" height="10"/><rect x="20" y="-40" width="8" height="10"/><rect x="34" y="-40" width="8" height="10"/></g></g>
+        </defs>
+        <g stroke="#7fb6cf" stroke-width="1.5" opacity=".5">
+          <line x1="80" y1="10" x2="70" y2="40"/><line x1="170" y1="20" x2="160" y2="50"/><line x1="260" y1="6" x2="250" y2="36"/><line x1="350" y1="18" x2="340" y2="48"/><line x1="440" y1="8" x2="430" y2="38"/><line x1="120" y1="60" x2="110" y2="90"/><line x1="300" y1="56" x2="290" y2="86"/><line x1="400" y1="66" x2="390" y2="96"/>
+        </g>
+        <polygon points="0,220 600,220 600,330 0,330" fill="url(#tanah)"/>
+        <polygon points="150,220 450,220 410,318 190,318" fill="none" stroke="#f2c14e" stroke-width="2.5" stroke-dasharray="8 7"/>
+        <rect x="150" y="220" width="128" height="98" fill="#5b5146"/><rect x="322" y="220" width="128" height="98" fill="#5b5146"/>
+        <rect x="270" y="196" width="8" height="122" fill="#a7a39b"/><rect x="322" y="196" width="8" height="122" fill="#a7a39b"/>
+        <rect x="278" y="150" width="44" height="168" fill="url(#air)"/>
+        <use href="#gedung" x="30" y="220"/><use href="#rumah" x="160" y="220"/><use href="#rumah" x="214" y="220"/><use href="#rumah" x="338" y="220"/><use href="#rumah" x="392" y="220"/><use href="#gedung" x="470" y="220"/>
+        <g class="flood"><rect x="0" y="196" width="600" height="26" fill="#3d9cc2" opacity=".62"/><path d="M0 196 q15 -5 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#bfe6f5" stroke-width="2"/></g>
+        <g transform="translate(560 96)"><rect x="0" y="0" width="16" height="160" fill="#fff"/><g fill="#f26b1d"><rect x="0" y="0" width="16" height="10"/><rect x="0" y="20" width="16" height="10"/><rect x="0" y="40" width="16" height="10"/><rect x="0" y="60" width="16" height="10"/><rect x="0" y="80" width="16" height="10"/><rect x="0" y="100" width="16" height="10"/><rect x="0" y="120" width="16" height="10"/><rect x="0" y="140" width="16" height="10"/></g><rect x="-6" y="98" width="28" height="3" fill="#fff"/></g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><b style="border:2px dashed #f2c14e"></b>Lebar alur asli, sekitar 20 m</span>
+      <span><b style="background:#2f8fb3"></b>Alur yang tersisa, sekitar 3 m</span>
+      <span><b style="background:#5b5146"></b>Bangunan di atas bekas badan kali</span>
+      <span><b style="background:linear-gradient(#fff 50%,#f26b1d 50%)"></b>Papan duga: air hingga 1,6 m (30 Okt 2025)</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:8px;overflow:hidden;margin:22px 0 26px}
+.fig1{background:var(--bg);padding:18px 18px 16px}
+.fig1 strong{display:block;font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--siagaInk);white-space:nowrap}
+.fig1 span{font-size:15px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:20px 44px}
+.hak{background:var(--panel);border-left:5px solid var(--water);padding:16px 20px;border-radius:0 8px 8px 0}
+.hak p:last-child{margin:0}
+</style>
+<section class="band" id="masalah">
+  <div class="wrap">
+    <h2>Banjir yang terulang setiap musim hujan</h2>
+    <p class="lead">Banjir di Kemang disebut sudah berulang 5 sampai 6 tahun. Penyebabnya bertumpuk: alur kali menyempit karena bangunan, sedimen dan sampah menumpuk, dan tanggul rusak.</p>
+    <div class="figs">
+      <div class="fig1"><strong>53 RT</strong><span>terendam di Jakarta Selatan pada malam 30 Oktober 2025</span></div>
+      <div class="fig1"><strong>1,6 m</strong><span>ketinggian air tertinggi pada kejadian yang sama</span></div>
+      <div class="fig1"><strong>20 → 3 m</strong><span>penyempitan Kali Krukut di sebagian titik</span></div>
+      <div class="fig1"><strong>8 tanggul</strong><span>roboh atau longsor di Jaksel setelah hujan deras akhir Oktober 2025</span></div>
+    </div>
+    <div class="two">
+      <div>
+        <h3>Mengapa ini penting</h3>
+        <p>Banjir merendam rumah, memaksa warga mengungsi, merusak barang, dan melumpuhkan jalan seperti Jl. Kemang Raya. Yang paling dirugikan adalah warga di bantaran kali, lansia, dan anak-anak.</p>
+        <p>Pada 30 Oktober 2025, tanggul di kawasan Kemang Village retak dan bocor sehingga Kali Krukut meluap ke Jl. Kemang Raya.</p>
+      </div>
+      <div class="hak">
+        <h3>Hak dan kewajiban kita</h3>
+        <p><b>Hak warga:</b> lingkungan hidup yang baik dan sehat (Pasal 28H ayat 1 UUD 1945) dan rasa aman dari ancaman banjir.</p>
+        <p><b>Kewajiban negara:</b> mengelola sungai dan drainase, menertibkan sempadan, dan memberi peringatan dini.</p>
+        <p><b>Kewajiban warga:</b> tidak membuang sampah ke saluran, ikut kerja bakti, dan mengawasi pelaksanaan kebijakan sebagai bagian dari kehidupan berdemokrasi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#data{background:var(--panel)}
+.chart{display:grid;gap:8px;margin:20px 0 8px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;align-items:center;gap:10px;font-size:15px}
+.row .lbl{white-space:nowrap}
+.bar{height:22px;background:var(--water);border-radius:0 3px 3px 0}
+.row.top .bar{background:var(--siaga)}
+.row .val{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto;margin-top:26px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--bg)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:color-mix(in srgb,var(--water) 14%,var(--bg))}
+td.n{text-align:right;white-space:nowrap}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 8px;text-align:right}.stack td::before{content:attr(data-l);font-weight:700;text-align:left}.row{grid-template-columns:7em minmax(0,1fr) 2.6em}}
+</style>
+<section class="band" id="data">
+  <div class="wrap">
+    <h2>Sembilan kali terendam dalam sebelas bulan</h2>
+    <p class="lead">Jumlah RT yang terendam banjir di Jakarta Selatan per kejadian, Juli 2025 sampai Mei 2026. Puncaknya 58 RT pada 20 Februari 2026.</p>
+    <div class="chart" id="chart"></div>
+    <p class="note">Grafik 1. Diolah dari data BPBD DKI Jakarta yang dikutip media pada tanggal kejadian. Data 5 Mei 2026 hanya untuk Kelurahan Petogogan.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Tanggal</th><th>Lokasi</th><th>RT terendam</th><th>Tinggi air</th><th>Penyebab</th></tr></thead>
+        <tbody id="tbl"></tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:8px">Tabel 1. Kejadian banjir di Jakarta Selatan. Tanda "-" berarti data tidak disebutkan.</p>
+  </div>
+</section>
+
+<style>
+.pols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px;margin:22px 0}
+.pol{border:1px solid var(--line);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.pol .lvl{font-size:14px;color:var(--soft)}
+.pol p{font-size:16px;margin:0}
+.gauge{display:flex;gap:4px;margin-top:auto;padding-top:8px;align-items:center}
+.gauge i{width:22px;height:10px;border-radius:2px;background:var(--line)}
+.gauge i.on{background:var(--siaga)}
+.gauge span{margin-left:8px;font-weight:700;font-size:15px}
+.hipo{background:var(--river);color:#fff;border-radius:8px;padding:22px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:start}
+.hipo .A{font-family:Archivo,sans-serif;font-size:64px;line-height:1;color:var(--siaga)}
+.hipo p{margin:0;color:#d9ebf3}
+.hipo h3{color:#fff}
+</style>
+<section class="band" id="kebijakan">
+  <div class="wrap">
+    <h2>Aturannya ada, pelaksanaannya lemah</h2>
+    <p class="lead">Kami menilai enam kebijakan dan program dari tingkat kota sampai nasional. Tidak ada yang mendapat nilai pengaruh lebih dari 3 dari 5.</p>
+    <div class="pols" id="pols"></div>
+    <div class="hipo">
+      <div class="A" aria-hidden="true">A</div>
+      <div>
+        <h3>Hipotesis A: kebijakan sudah ada, tetapi tidak efektif di lapangan</h3>
+        <p>Drainase, normalisasi sungai, larangan buang sampah, penataan bantaran, dan peringatan dini sebenarnya sudah diatur. Namun pemeliharaan tidak rutin, jangkauan belum menyeluruh, serta sosialisasi dan pengawasan masih kurang, sehingga banjir tetap terjadi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#solusi{background:var(--river);color:#fff}
+#solusi .lead{color:#bcd7e4}
+.sols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24em),1fr));gap:22px;margin-top:22px}
+.sol{background:#103a53;border-radius:10px;padding:22px 24px}
+.sol .tag{display:inline-block;background:var(--siaga);color:#fff;font-weight:700;font-size:14px;padding:3px 10px;border-radius:4px;margin-bottom:10px}
+.sol h3{font-size:26px;color:#fff}
+.sol p{color:#d9ebf3}
+.sol h4{margin:14px 0 6px;font-size:16px;color:#ffd2b5}
+.sol ul{margin:0;padding-left:20px;color:#e6f2f8}
+.sol li{margin-bottom:4px}
+.cek{margin-top:28px;background:#fff;color:#0e1b24;border-radius:10px;padding:22px 24px}
+.cek h3{margin-bottom:4px}
+.cek label{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;border-bottom:1px solid #dde7ec;cursor:pointer}
+.cek input{width:22px;height:22px;accent-color:#f26b1d;flex:none}
+.cek .done{font-weight:700;margin-top:12px;color:#b84a0c}
+</style>
+<section class="band" id="solusi">
+  <div class="wrap">
+    <h2>Dua solusi yang dimulai dari warga</h2>
+    <p class="lead">Kedua solusi ini tidak menggantikan tugas pemerintah. Tujuannya agar kebijakan yang sudah ada benar-benar berjalan sampai ke tingkat rumah dan RT.</p>
+    <div class="sols">
+      <article class="sol">
+        <span class="tag">Solusi 1</span>
+        <h3>Kali Ku Bersih, Rumahku Aman</h3>
+        <p>Setiap rumah dan lingkungan menjadi titik pencegahan sampah yang menyumbat saluran dan sungai, sehingga air mengalir lancar dan banjir berkurang sejak dari sumbernya.</p>
+        <h4>Kebiasaan di rumah</h4>
+        <ul><li>Tidak membuang sampah apa pun ke selokan, kali, atau saluran air</li><li>Memilah dan menyimpan sampah sesuai jenisnya</li><li>Membersihkan selokan depan rumah agar tidak tersumbat</li><li>Membuang sampah sesuai jadwal pengangkutan resmi</li></ul>
+        <h4>Kerja sama lingkungan</h4>
+        <ul><li>Kelompok peduli sungai dengan jadwal piket kebersihan saluran</li><li>Membersihkan tumpukan sampah di bantaran kali secara berkala</li><li>Mengedukasi tetangga tentang bahaya membuang sampah ke air</li><li>Melapor ke pihak berwenang jika ada pembuangan yang merusak</li></ul>
+      </article>
+      <article class="sol">
+        <span class="tag">Solusi 2</span>
+        <h3>Siaga Krukut: RT Tanggap Banjir</h3>
+        <p>Informasi peringatan dini resmi dari BPBD, Pantau Banjir, dan JAKI diteruskan langsung ke warga bantaran kali lewat relawan di setiap RT. Rumah warga juga diberi lubang biopori agar air hujan meresap ke tanah.</p>
+        <h4>Jaringan info siaga</h4>
+        <ul><li>1-2 relawan siaga di setiap RT</li><li>Relawan memantau Pantau Banjir, JAKI, dan akun resmi BPBD saat hujan deras</li><li>Status siaga diteruskan ke grup WhatsApp RT dengan pesan singkat</li><li>Lansia, balita, dan penyandang disabilitas dibantu evakuasi lebih dulu</li></ul>
+        <h4>Gerakan biopori warga</h4>
+        <ul><li>Minimal 2 lubang biopori di setiap rumah yang punya halaman</li><li>Lubang diisi sampah organik dapur, sekaligus mengurangi sampah</li><li>Diperiksa dan dibersihkan setiap bulan</li></ul>
+      </article>
+    </div>
+    <div class="cek" id="cek">
+      <h3>Mulai dari rumahmu minggu ini</h3>
+      <p style="color:#4a5a66">Centang yang sudah kamu lakukan. Centangmu hanya tersimpan di perangkat ini.</p>
+      <div id="items"></div>
+      <p class="done" id="done" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.essay{max-width:760px}
+.essay .kosong{border:2px dashed var(--line);border-radius:8px;padding:22px;color:var(--soft)}
+</style>
+<section class="band" id="esai">
+  <div class="wrap essay">
+    <h2>Esai</h2>
+    <div class="kosong" id="esai-isi">
+      <p style="margin:0">Esai lengkap kelompok kami ditampilkan di bagian ini.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#umpan-balik{background:var(--panel)}
+.fb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:20px 44px;align-items:center}
+.fb ol{margin:0;padding-left:20px}
+.fb li{margin-bottom:6px}
+</style>
+<section class="band" id="umpan-balik">
+  <div class="wrap fb">
+    <div>
+      <h2>Bagaimana pendapatmu?</h2>
+      <p class="lead">Umpan balikmu membantu kami menilai apakah kampanye ini jelas dan meyakinkan. Mengisi formulir hanya butuh sekitar 2 menit.</p>
+      <a class="btn main" id="form-link" href="https://forms.google.com/">Isi formulir umpan balik</a>
+    </div>
+    <div>
+      <h3>Yang kami tanyakan</h3>
+      <ol><li>Apakah informasi di website ini mudah dipahami?</li><li>Apakah tampilannya nyaman dan mudah dijelajahi?</li><li>Solusi mana yang paling mungkin kamu lakukan?</li><li>Apa saran untuk kampanye ini?</li></ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--river);color:#d9ebf3}
+.foot h2{color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:22px 44px}
+.foot h3{color:#fff;font-size:19px}
+.foot ul{margin:0;padding-left:18px;font-size:15px}
+.foot li{margin-bottom:4px;overflow-wrap:anywhere}
+.foot .small{font-size:14px;color:#9fc3d4;margin-top:26px;border-top:1px solid #1f4a63;padding-top:16px}
+</style>
+<footer class="band foot" id="penulis">
+  <div class="wrap">
+    <h2>Tentang website dan penulis</h2>
+    <div class="cols">
+      <div>
+        <h3>Penulis</h3>
+        <p>Gym Nastiar<br>Loren</p>
+        <p>Kelas 12, Sekolah Murid Merdeka<br>Jl. Jeruk Purut No.11, Cilandak Timur, Pasar Minggu, Jakarta Selatan 12560</p>
+      </div>
+      <div>
+        <h3>Tentang website</h3>
+        <p>Website ini adalah media kampanye digital untuk Asesmen Sumatif Proyek Tematik Kelas 12. Topiknya banjir lokal akibat luapan Kali Krukut di Jakarta Selatan.</p>
+        <p>Data dikumpulkan dari BPBD DKI Jakarta, Dinas SDA DKI Jakarta, dan pemberitaan media tahun 2025-2026.</p>
+      </div>
+      <div>
+        <h3>Sumber utama</h3>
+        <ul>
+          <li>BPBD DKI Jakarta melalui Antara, Metro TV, detikNews, Kompas TV, Suara.com</li>
+          <li>Dinas SDA DKI Jakarta (dsda.jakarta.go.id)</li>
+          <li>Perda DKI Jakarta No. 3 Tahun 2013 tentang Pengelolaan Sampah</li>
+          <li>PP No. 38 Tahun 2011 tentang Sungai</li>
+          <li>Permen PUPR No. 28/PRT/M/2015 tentang Garis Sempadan Sungai</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">Siaga Kali Krukut, 2026. Daftar pustaka lengkap tercantum di akhir esai.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const ev = [
+    ["7 Jul 2025","Jakarta Selatan, terparah Pela Mampang",27,"hingga 150 cm","Hujan deras"],
+    ["16 Sep 2025","Jakarta Selatan",6,"hingga 50 cm","Hujan deras"],
+    ["29 Okt 2025","Jakarta Selatan, antara lain Petogogan",35,"-","Hujan deras, luapan Kali Krukut dan Kali Mampang"],
+    ["30 Okt 2025","Kemang, Bangka, dan sekitarnya",53,"hingga 160 cm","Tanggul Kemang Village retak, Kali Krukut meluap"],
+    ["18 Nov 2025","Jakarta Selatan, antara lain Kemang Utara",18,"30-85 cm","Hujan deras, luapan Kali Krukut dan Kali Mampang"],
+    ["12 Jan 2026","Cilandak Timur, Pondok Labu, Cilandak Barat",19,"hingga 95 cm","Luapan Kali Krukut"],
+    ["4 Feb 2026","Petogogan",39,"30-80 cm","Luapan Kali Krukut dan PHB Nipam"],
+    ["20 Feb 2026","Jakarta Selatan, Petogogan 28 RT",58,"-","Hujan deras, luapan Kali Krukut dan PHB Nipam"],
+    ["5 Mei 2026","Petogogan (3 RW)",37,"-","Hujan deras"]
+  ];
+  const max = Math.max(...ev.map(e => e[2]));
+  document.getElementById("chart").innerHTML = ev.map(e =>
+    `<div class="row${e[2] === max ? " top" : ""}"><span class="lbl">${e[0]}</span><div class="bar" style="width:${(e[2] / max * 100).toFixed(1)}%"></div><span class="val">${e[2]}</span></div>`).join("");
+  document.getElementById("tbl").innerHTML = ev.map(e =>
+    `<tr><td data-l="Tanggal">${e[0]}</td><td data-l="Lokasi">${e[1]}</td><td data-l="RT terendam" class="n">${e[2]}</td><td data-l="Tinggi air" class="n">${e[3]}</td><td data-l="Penyebab">${e[4]}</td></tr>`).join("");
+
+  const pols = [
+    ["Gerebek Lumpur dan pengerukan saluran","Provinsi dan kota",2,"Pengerukan ada, misalnya 292 m Kali Krukut di Kemang (Juli 2025), tetapi tidak rutin dan baru gencar menjelang musim hujan."],
+    ["Normalisasi Kali Krukut","Provinsi",3,"Direncanakan lebih dari 10 tahun, baru dijadwalkan mulai 2026 sepanjang 1,3 km. Pembebasan lahan butuh sekitar Rp344 miliar."],
+    ["Perda DKI No. 3/2013 tentang Pengelolaan Sampah","Provinsi",2,"Ada denda bagi pembuang sampah sembarangan, tetapi penindakannya jarang dan sampah masih ditemukan di kali."],
+    ["PP 38/2011 tentang Sungai dan Permen PUPR 28/2015","Nasional",2,"Sempadan sungai harus bebas bangunan, tetapi banyak bangunan berdiri di atas badan dan sempadan Kali Krukut."],
+    ["Sistem peringatan dini banjir (DEWS, Pantau Banjir, JAKI)","Provinsi",3,"EWS digital terpasang di 90 titik rawan (2024), tetapi informasinya tidak selalu cepat sampai ke warga."],
+    ["Program sumur resapan","Provinsi dan kota",3,"29.833 titik di Jakarta hingga Desember 2023, tetapi belum merata dan efektivitasnya masih diperdebatkan."]
+  ];
+  document.getElementById("pols").innerHTML = pols.map(p =>
+    `<div class="pol"><h3>${p[0]}</h3><span class="lvl">Tingkat ${p[1]}</span><p>${p[3]}</p><div class="gauge" aria-label="Nilai pengaruh ${p[2]} dari 5">${[1,2,3,4,5].map(i => `<i class="${i <= p[2] ? "on" : ""}"></i>`).join("")}<span>${p[2]}/5</span></div></div>`).join("");
+
+  const items = [
+    "Tidak membuang sampah ke selokan atau kali",
+    "Memilah sampah organik dan anorganik di rumah",
+    "Membersihkan selokan depan rumah",
+    "Membuat lubang biopori di halaman",
+    "Memasang aplikasi JAKI atau menyimpan situs Pantau Banjir",
+    "Mengajak satu tetangga ikut menjaga saluran air"
+  ];
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem("siaga-cek") || "[]"); } catch (e) { saved = []; }
+  const box = document.getElementById("items");
+  box.innerHTML = items.map((t, i) => `<label for="cek-${i}"><input type="checkbox" id="cek-${i}" ${saved.includes(i) ? "checked" : ""}>${t}</label>`).join("");
+  const done = document.getElementById("done");
+  const update = () => {
+    const on = items.map((_, i) => document.getElementById("cek-" + i).checked ? i : -1).filter(i => i >= 0);
+    try { localStorage.setItem("siaga-cek", JSON.stringify(on)); } catch (e) {}
+    done.textContent = on.length === items.length ? "Semua sudah kamu lakukan. Terima kasih sudah menjaga Kali Krukut!" : on.length + " dari " + items.length + " langkah sudah kamu lakukan.";
+  };
+  box.addEventListener("change", update);
+  update();
+}
+</script>
+</body>
+</html>
